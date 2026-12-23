@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-quiet
+      name: 'dsh-composer-quiet'

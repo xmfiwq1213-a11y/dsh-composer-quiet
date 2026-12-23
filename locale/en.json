@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quiet composer",
+    "description": "Hides plugin-added buttons in the message composer so the input bar returns to its clean native layout. Hidden here: the prompt-enhancer pill (✦ 基础), image-provider pill and Image Studio shortcut, vision toggle (识图), Design Studio toggle (设计台), EAC Design World mode selector (正常模式), and the visible voice-input microphone. It only replaces the presentation of these controls; it does not uninstall, disable, or delete any plugin, changes no built-in composer button, and leaves the voice hotkey untouched. Disable this plugin and refresh the page to bring every button back. Only the listed controls are covered; buttons added later by other plugins are not affected."
+  }
+}
